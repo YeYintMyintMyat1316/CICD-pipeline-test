@@ -1,8 +1,8 @@
 {
-  "name": "login-demo",
+  "name": "cicd-pipeline-test",
   "version": "1.0.0",
-  "description": "Simple login form with Jest unit tests",
-  "main": "login.js",
+  "description": "Simple login application with Jest unit tests",
+  "main": "CI-Demo/login.js",
   "scripts": {
     "test": "jest"
   },
